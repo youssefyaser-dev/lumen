@@ -1,0 +1,1 @@
+{ "name": "lumen", "version": "1.0.0", "description": "A small ray tracer in plain JavaScript: spheres, a checker floor, shadows, specular highlights and mirror bounces, drawn to a canvas.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8799" }, "license": "MIT" }
