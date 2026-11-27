@@ -1,0 +1,10 @@
+export const v = (x, y, z) => ({ x, y, z });
+export const add = (a, b) => v(a.x + b.x, a.y + b.y, a.z + b.z);
+export const sub = (a, b) => v(a.x - b.x, a.y - b.y, a.z - b.z);
+export const mul = (a, s) => v(a.x * s, a.y * s, a.z * s);
+export const hadamard = (a, b) => v(a.x * b.x, a.y * b.y, a.z * b.z);
+export const dot = (a, b) => a.x * b.x + a.y * b.y + a.z * b.z;
+export const cross = (a, b) => v(a.y * b.z - a.z * b.y, a.z * b.x - a.x * b.z, a.x * b.y - a.y * b.x);
+export const len = (a) => Math.sqrt(dot(a, a));
+export const norm = (a) => { const l = len(a); return l === 0 ? a : mul(a, 1 / l); };
+export const reflect = (d, n) => sub(d, mul(n, 2 * dot(d, n)));
